@@ -1,0 +1,74 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(235, 209, 227)
+}
+
+.caja1 {
+    background-color: rgb(223, 247, 12);
+    border: 2px solid black;
+    height: 220px;
+    
+    
+}
+
+.caja2 {
+    background-color: rgb(100, 13, 100);
+    border: 2px solid black;
+    height: 220px;
+}
+
+.caja3 {
+    background-color: rgb(223, 247, 12);
+    border: 2px solid black;
+    height: 220px;
+}
+
+.caja4 {
+    background-color: rgb(92, 24, 105);
+    border: 2px solid black;
+    height: 220px;
+}
+
+.caja5 {
+    background-color: rgb(223, 247, 12);
+    border: 2px solid black;
+    height: 220px;
+}
+
+
+.caja6 {
+    background-color: rgb(108, 27, 124);
+    border: 2px solid black;
+    height: 220px;
+}
+
+.caja7 {
+    background-color: rgb(92, 24, 105);
+    border: 2px solid black;
+    height: 220px;
+}
+
+
+.caja8 {
+    background-color: rgb(92, 24, 105);
+    border: 2px solid black;
+    height: 220px;
+}
+
+.caja9 {
+    background-color: rgb(92, 24, 105);
+    border: 2px solid black;
+    height: 220px;
+}
+
+.caja10 {
+    background-color: rgb(92, 24, 105);
+    border: 2px solid black;
+    height: 220px;
+}
